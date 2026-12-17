@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="assets/github-profile-banner.png" width="100%" alt="Lina Boudaoud - Software Engineering Student" />
+
 
 <br/>
 
